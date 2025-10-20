@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <title>Secure Password Generator</title>
+  </head>
+  <body>
+    <div class="background-animation"></div> <!-- Dynamic background -->
+
+    <div class="container">
+      <h1>Secure Password Generator</h1>
+
+      <div class="inputBox" data-tooltip="Password copied!">
+        <input type="text" class="passBox" id="passBox" disabled placeholder="Generate a password..." />
+        <span class="material-icons" id="copyIcon">content_copy</span>
+      </div>
+
+      <div class="password-strength">
+        <div class="strength-bar" id="strengthBar"></div>
+        <span id="strengthText">Very Weak</span>
+      </div>
+
+      <div class="row">
+        <label for="inputSlider">Password Length</label>
+        <div class="slider-group">
+          <input type="range" min="4" max="30" value="12" id="inputSlider" />
+          <span id="sliderValue" class="slider-value">12</span>
+        </div>
+      </div>
+
+      <div class="row-checkbox">
+        <label for="lowercase">Include Lowercase Letters (a-z)</label>
+        <input type="checkbox" id="lowercase" hidden checked/>
+        <span class="toggle-switch"></span>
+      </div>
+
+      <div class="row-checkbox">
+        <label for="uppercase">Include Uppercase Letters (A-Z)</label>
+        <input type="checkbox" id="uppercase" hidden checked/>
+        <span class="toggle-switch"></span>
+      </div>
+
+      <div class="row-checkbox">
+        <label for="numbers">Include Numbers (0-9)</label>
+        <input type="checkbox" id="numbers" hidden checked/>
+        <span class="toggle-switch"></span>
+      </div>
+
+      <div class="row-checkbox">
+        <label for="symbols">Include Symbols (@#$%)</label>
+        <input type="checkbox" id="symbols" hidden checked/>
+        <span class="toggle-switch"></span>
+      </div>
+
+      <button type="button" class="genBtn" id="genBtn">
+        Generate Password
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
